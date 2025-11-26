@@ -1,0 +1,130 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Full Task Page</title>
+</head>
+<body>
+    <img src="logo.jpg" alt=""/>
+    <h1 style="color:#222;">Main Heading</h1>
+    <h2 style="color:#444;">Sub Heading</h2>
+    <p style="color:#555; max-width:700px;">
+        This page includes all the required elements: headings, paragraphs, a styled table, 
+        and a full HTML form with all input types and attributes.
+    </p>
+    <p style="color:#666;">
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer vitae lorem et 
+        lectus posuere aliquam. Cras imperdiet, ipsum at commodo egestas, metus urna 
+        malesuada velit, ac facilisis nisi nisi ut sapien.
+    </p>
+
+    <a href="https://www.google.com" target="_blank" 
+       style="color:blue; text-decoration:underline; font-size:16px;">
+        Visit Google
+    </a>
+
+    <br><br>
+    <h3 style="color:#333;">Simple Student Table</h3>
+
+    <table border="1" style="border-collapse: collapse; width:60%;">
+        <thead style="background:#ddd;">
+            <tr>
+                <th>Name</th>
+                <th>Age</th>
+                <th>City</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Ali</td>
+                <td>22</td>
+                <td>Cairo</td>
+            </tr>
+        </tbody>
+
+        <tr>
+            <td>Mona</td>
+            <td>20</td>
+            <td>Alex</td>
+        </tr>
+
+        <tr>
+            <td>Sayed</td>
+            <td>25</td>
+            <td>Giza</td>
+        </tr>
+    </table>
+
+    <br><br>
+
+    <h2 style="color:#333;"> Full Form Task</h2>
+
+    <form>
+
+        <label style="color:#444;">Name:</label>
+        <input type="text" name="name" placeholder="Enter your name" style="margin-bottom:10px;" required><br><br>
+
+        <label style="color:#444;">Username:</label>
+        <input type="text" name="username" placeholder="Your username" required><br><br>
+
+        <label>Email:</label>
+        <input type="email" name="email" placeholder="example@mail.com" required><br><br>
+
+        <label>Password:</label>
+        <input type="password" name="password" required><br><br>
+
+        <label>Country:</label>
+        <input type="text" name="country" value="Egypt" style="color:green;" required><br><br>
+
+        <label>Age:</label>
+        <input type="number" name="age" min="18" max="60" required><br><br>
+
+        <label>Birthday:</label>
+        <input type="date" name="birthday" required><br><br>
+
+        <label>Choose a file:</label>
+        <input type="file" name="file" required><br><br>
+
+        <label>Choose your city:</label>
+        <select name="city" style="color:blue;" required>
+            <option>Cairo</option>
+            <option>Alex</option>
+            <option>Giza</option>
+        </select><br><br>
+
+        <label>Favorite fruit:</label>
+        <input list="fruits" name="fruit" required>
+        <datalist id="fruits">
+            <option value="Apple">
+            <option value="Banana">
+            <option value="Orange">
+        </datalist>
+
+        <br/><br/>
+
+        <label>Gender:</label><br>
+        <input type="radio" name="gender" value="male" required> Male<br>
+        <input type="radio" name="gender" value="female" required> Female<br><br>
+
+        <label>Skills:</label><br>
+        <input type="checkbox" name="skill_html" value="HTML"> HTML<br>
+        <input type="checkbox" name="skill_css" value="CSS"> CSS<br>
+        <input type="checkbox" name="skill_js" value="JS" > JavaScript<br><br>
+
+        <label>Disabled Input:</label>
+        <input type="text" name="disabled_input" value="You can't edit this" disabled><br><br>
+
+        <label>Readonly Input:</label>
+        <input type="text" name="readonly_input" value="Read only here" readonly required><br><br>
+
+        <label>Message:</label><br>
+        <textarea rows="4" cols="40" name="message" placeholder="Write something..." 
+                  style="border:1px solid #999;" required></textarea><br><br>
+
+        <button style="background:green; color:white; padding:8px 16px; border:none; border-radius:5px;">
+            Submit
+        </button>
+    </form>
+
+</body>
+</html>
+
